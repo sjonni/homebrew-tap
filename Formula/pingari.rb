@@ -1,9 +1,9 @@
 class Pingari < Formula
   desc "Watch a network and get alerted when a device stops responding"
   homepage "https://github.com/sjonni/homebrew-tap"
-  url "https://github.com/sjonni/homebrew-tap/releases/download/v0.94.0/pingari-macos.zip"
-  version "0.94.0"
-  sha256 "e8882dc4301c07c4b985620cce93e0131a02164751d826c02ac8eb2dd51d6755"
+  url "https://github.com/sjonni/homebrew-tap/releases/download/v0.95.0/pingari-macos.zip"
+  version "0.95.0"
+  sha256 "4f6a9b8a0b2da87660b23e5e9ab590fba7bf36ebe62ed4f33de712ae6dd3668f"
 
   depends_on :macos
 
