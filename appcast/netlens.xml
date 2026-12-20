@@ -6,6 +6,16 @@
     <description>Netlens updates.</description>
     <language>en</language>
     <item>
+      <title>Netlens 0.98.0</title>
+      <pubDate>Sun, 20 Dec 2026 00:58:58 GMT</pubDate>
+      <sparkle:version>1305</sparkle:version>
+      <sparkle:shortVersionString>0.98.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/sjonni/homebrew-tap/releases/tag/v0.98.0</sparkle:fullReleaseNotesLink>
+      <description>&lt;p&gt;Netlens 0.98.0. The release page lists what changed.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/sjonni/homebrew-tap/releases/download/v0.98.0/Netlens-0.98.0.dmg" length="42979462" type="application/octet-stream" sparkle:edSignature="tuVThBknr4x5wsw38O6oRizmi/bocvLHGKlRjOjassjU0V7MEfrPoddJqrg7nhaaNOH33QFuDpWHT9r0/sNbCA==" />
+    </item>
+    <item>
       <title>Netlens 0.97.0</title>
       <pubDate>Fri, 18 Dec 2026 07:57:46 GMT</pubDate>
       <sparkle:version>1230</sparkle:version>
