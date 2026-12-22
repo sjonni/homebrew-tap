@@ -1,6 +1,6 @@
 cask "netlens" do
-  version "0.99.0"
-  sha256 "bd87f608d33b04ce4d1d940dd7ffabcd99a3f2dd801bbbb4f8c332b4107e65ec"
+  version "1.0.0"
+  sha256 "b490b4c70c3070249a40c77bada80dfc914d566cbb25d662429fbf90974e67b3"
 
   url "https://github.com/sjonni/homebrew-tap/releases/download/v#{version}/Netlens-#{version}.dmg"
   name "Netlens"
